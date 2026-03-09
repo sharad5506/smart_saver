@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+Allow: /login
+Allow: /register
+Allow: /forgot-password
+
+# Disallow backend API paths
+Disallow: /api/
+
+# Disallow authenticated frontend routes
+Disallow: /dashboard
+Disallow: /show_trans
+Disallow: /show_scheduled_trans
+Disallow: /wishlist
+Disallow: /monthly-reports
+Disallow: /profile
+
+Sitemap: https://SS-finance.vercel.app/sitemap.xml

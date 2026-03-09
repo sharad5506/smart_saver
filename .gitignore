@@ -1,0 +1,13 @@
+env/
+node_modules/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyc.*
+
+backend/SS_finance/.env
+frontend/SS_finance/.env
+
+*.sqlite3
+*.log
