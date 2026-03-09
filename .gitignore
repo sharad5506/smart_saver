@@ -11,3 +11,9 @@ frontend/SS_finance/.env
 
 *.sqlite3
 *.log
+
+requirements.txt
+SS_finance_backup.sql
+SS_finance_Black_book.docx
+SS_finance_Black_book.pdf
+SS_finance_Black_Book.*
